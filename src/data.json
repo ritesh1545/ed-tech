@@ -1,0 +1,29 @@
+{
+  "courses": {
+    "c1": {
+      "title": "Rigveda Adhyayan",
+      "price": 0,
+      "level": "Beginner"
+    },
+    "c2": {
+      "title": "Upanishad Wisdom",
+      "price": 0,
+      "level": "Intermediate"
+    },
+    "c3": {
+      "title": "Bhagavad Gita",
+      "price": 0,
+      "level": "All Levels"
+    },
+    "c4": {
+      "title": "Yoga & Meditation",
+      "price": 0,
+      "level": "Beginner"
+    },
+    "c5": {
+      "title": "Ayurveda Basics",
+      "price": 0,
+      "level": "Intermediate"
+    }
+  }
+}
